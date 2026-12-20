@@ -8,7 +8,7 @@ Proyek analisis data sederhana untuk tugas Machine Learning GDGoC Unsri 2026. Di
 
 [Hotel Booking Demand (Kaggle)](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand): 119.390 data pemesanan dari City Hotel dan Resort Hotel di Portugal, Juli 2015 sampai Agustus 2017.
 
-## Dashboard online:
+## Dashboard online
 [https://o6bdhburcbjfwtbfftrb38.streamlit.app/]
 
 ## Isi Repository
